@@ -1,8 +1,12 @@
 # Aurora Fjord Post
 
-![make.fun](https://img.shields.io/badge/make.fun-flight%20game-7fe8c8)
+[![make.fun](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200)
+![rank](https://make.fun/badge/best-flight-game-20261220-1200/Trojians/aurora-fjord-post/rank.svg)
+![reward](https://make.fun/badge/best-flight-game-20261220-1200/Trojians/aurora-fjord-post/reward.svg)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 ![offline](https://img.shields.io/badge/offline-static%20files-success)
+
+Entered in [Make the best flight game](https://make.fun/bounty/best-flight-game-20261220-1200) on make.fun.
 
 Fly the night mail in a red ski-plane. Take off from a lantern-lit ice
 runway, thread eight glowing lantern rings up a frozen fjord under the
