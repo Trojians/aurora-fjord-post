@@ -11,7 +11,8 @@ Entered in [Make the best flight game](https://make.fun/bounty/best-flight-game-
 Fly the night mail in a red ski-plane. Take off from a lantern-lit ice
 runway, thread eight glowing lantern rings up a frozen fjord under the
 aurora borealis, then turn for home and land on the ice before the par
-time runs out.
+time runs out. Par is 4:30 — a clean run threads all eight rings,
+touches down gently on runway 18 and rolls to a stop with time to spare.
 
 ![Chase view over the frozen fjord, gold ring ahead](screenshots/1-cover.jpg)
 
